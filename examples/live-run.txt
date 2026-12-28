@@ -1,0 +1,71 @@
+# Real read-only run against https://api.ston.fi
+# Command: node bin/stonfi-pool-check.mjs pair TON USDT --amount 10
+# Run at: 2026-12-28 18:15 EST
+
+stonfi-pool-check — read-only STON.fi pool status and swap preview
+Source: https://api.ston.fi
+Checked: 2026-12-28T23:15:12.252Z
+
+Pair: GRAM (TON) -> USD₮
+  GRAM (TON): EQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAM9c (9 decimals)
+  USD₮: EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs (6 decimals)
+Swap preview: 10 GRAM (TON) (10000000000 units), slippage 0.01
+API default route (no pool specified): pool EQD8TJ8xEWB1SpnRE4d89YO3jl0W0EiBnNS4IBaHaUmdfizE
+
+[1] EQCGScrZe1xbyWqWDvdI6mzP-GAcAWFv6ZXuaJOuSqemxku4  <best output>
+    router EQCS4UEa5UaJLzOyyKieqQOQ2P9M-7kXpkO5HnP3Bv250cN3  v2.2 ConstantProduct  liquidity $3,640,222
+    swap:      7.046447 USD₮ (min 6.975982), price impact 0.0004%, fee 0.10%
+    liquidity: allowed (simulation succeeded)
+[2] EQD8TJ8xEWB1SpnRE4d89YO3jl0W0EiBnNS4IBaHaUmdfizE  <API default>
+    router EQB3ncyBUTjZUA5EnFKR5_EnOMI9V1tTEAAPaiU71gc4TiUt  v1.0 ConstantProduct  liquidity $3,738,219
+    swap:      7.040934 USD₮ (min 6.970524), price impact 0.0004%, fee 0.30%
+    liquidity: allowed (simulation succeeded)
+    notes:     tag pool:liquidity_provision:not_recommended
+[3] EQBOdxSlGhjxjVYVwi6blHxfS1tWsOXesMrA1npnuiWeOKgI
+    router EQBCl1JANkTpMpJ9N3lZktPMpp2btRe2vVwHon0la8ibRied  v2.1 ConstantProduct  liquidity $9.31
+    swap:      2.801152 USD₮ (min 2.77314), price impact 60.1657%, fee 0.60%
+    liquidity: DISABLED (1032: Liquidity provision is disabled for router EQBCl1JANkTpMpJ9N3lZktPMpp2btRe2vVwHon0la8ibRied)
+    notes:     router liquidity_provision_disabled = true; tag pool:liquidity_provision:forbidden
+[4] EQCKwzXtkJ-UbcQqzN-VkUAqTf5tuYwr5XWN83X0g__JrDr6
+    router EQBQ_UBQvR9ryUjKDwijtoiyyga2Wl-yJm6Y8gl0k-HDh_5x  v2.2 ConstantProduct  liquidity $1.05
+    swap:      0.488422 USD₮ (min 0.483537), price impact 93.1021%, fee 2.93%
+    liquidity: allowed (simulation succeeded)
+[5] EQC18rzqxFnVONu9YSkxxukXp-x4YJ7XLyeK-RxqxmeXqQQw
+    router EQBjM7B2PKa82IPKrUFbMFaKeQDFGTMRnrvY1TmptC7Kxz7B  v2.1 ConstantProduct  liquidity $0.17
+    swap:      0.081669 USD₮ (min 0.080852), price impact 98.8423%, fee 14.88%
+    liquidity: DISABLED (1032: Liquidity provision is disabled for router EQBjM7B2PKa82IPKrUFbMFaKeQDFGTMRnrvY1TmptC7Kxz7B)
+    notes:     router liquidity_provision_disabled = true
+[6] EQCq_rpS7wlI59E9wEomK6oQMQLhUB_vrMlUaN-YNh0HXwH1
+    router EQCS4UEa5UaJLzOyyKieqQOQ2P9M-7kXpkO5HnP3Bv250cN3  v2.2 ConstantProduct  liquidity $0
+    swap:      BLOCKED: 1010: Pool EQCq_rpS7wlI59E9wEomK6oQMQLhUB_vrMlUaN-YNh0HXwH1 does not support token pair EQBnGWMCf3-FZZq1W4IWcWiGAc3PHuZ0_H-7sad2oY00o83S / EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs
+    liquidity: skipped: Pool has no reserves; skipped liquidity simulation.
+[7] EQDwj2er32XSaqhWLUQYwjWzU6b9JBCLobYF0cxJiFRp0ElJ
+    router EQDQ6j53q21HuZtw6oclm7z4LU2cG6S2OKvpSSMH548d7kJT  v2.2 ConstantProduct  liquidity $0.04
+    swap:      0.018797 USD₮ (min 0.018609), price impact 99.7466%, fee 44.29%
+    liquidity: allowed (simulation succeeded)
+
+Summary: 7 pool(s); swaps simulate on 6, blocked on 1; liquidity deposits simulate on 4, disabled on 2, locked on 0, skipped on 1 (no reserves).
+Pools of this pair that still accept liquidity: EQCGSc…xku4, EQD8TJ…fizE, EQCKwz…rDr6, EQDwj2…0ElJ
+
+Read-only: simulations are computed by the STON.fi API. Nothing is signed or sent. Not financial advice.
+
+# Command: node bin/stonfi-pool-check.mjs pool EQBqOPYbyN0YpKw5LXW1Gf_cZ4dkUBEWDqqpO-Q9n68VfC_F --from USDT --amount 1
+
+stonfi-pool-check — read-only STON.fi pool status and swap preview
+Source: https://api.ston.fi
+Checked: 2026-12-28T23:15:15.977Z
+
+Pair: USD₮ -> WETH
+  USD₮: EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs (6 decimals)
+  WETH: EQBTkLAhEteZCRgRe_xMs5ZE0bMrduYxKbyzGCpXXW8dRWOT (18 decimals)
+Swap preview: 1 USD₮ (1000000 units), slippage 0.01
+
+[1] EQBqOPYbyN0YpKw5LXW1Gf_cZ4dkUBEWDqqpO-Q9n68VfC_F
+    router EQByADL5Ra2dldrMSBctgfSm2X2W1P61NVW2RYDb8eJNJGx6  v2.2 ConstantProduct  liquidity $92,339
+    swap:      BLOCKED: 1021: Pool EQBqOPYbyN0YpKw5LXW1Gf_cZ4dkUBEWDqqpO-Q9n68VfC_F is locked
+    liquidity: LOCKED (1021: Pool EQBqOPYbyN0YpKw5LXW1Gf_cZ4dkUBEWDqqpO-Q9n68VfC_F is locked)
+    notes:     pool is_locked = true
+
+Summary: 1 pool(s); swaps simulate on 0, blocked on 1; liquidity deposits simulate on 0, disabled on 0, locked on 1.
+
+Read-only: simulations are computed by the STON.fi API. Nothing is signed or sent. Not financial advice.
